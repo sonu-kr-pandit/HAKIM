@@ -1,0 +1,12 @@
+{
+  "name": "hakeem-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "description": "हक़ीम - Clinic Prescription & Patient Management System",
+  "scripts": {
+    "dev": "npm --prefix हक़ीम run dev",
+    "build": "npm --prefix हक़ीम run build",
+    "start": "npm --prefix हक़ीम run start",
+    "lint": "npm --prefix हक़ीम run lint"
+  }
+}
